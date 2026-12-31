@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:bowl", "minecraft:milk_bucket", "minecraft:cocoa_beans", "minecraft:sugar"],
+  "result": {"id": "tetogotchi:hot_chocolate", "count": 1}
+}

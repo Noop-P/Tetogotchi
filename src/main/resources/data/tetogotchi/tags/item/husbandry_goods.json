@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:wool",
+    "minecraft:leather",
+    "minecraft:feather",
+    "minecraft:egg",
+    "minecraft:honeycomb",
+    "minecraft:rabbit_foot",
+    "minecraft:rabbit_hide",
+    "minecraft:goat_horn",
+    "minecraft:turtle_scute",
+    "minecraft:armadillo_scute",
+    "minecraft:ink_sac",
+    "minecraft:glow_ink_sac",
+    "minecraft:hay_block"
+  ]
+}

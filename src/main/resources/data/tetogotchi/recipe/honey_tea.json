@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:bowl", "minecraft:honey_bottle", "minecraft:dandelion"],
+  "result": {"id": "tetogotchi:honey_tea", "count": 1}
+}

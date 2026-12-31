@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:white_wool", "minecraft:string"],
+  "result": {"id": "tetogotchi:bandage", "count": 3}
+}

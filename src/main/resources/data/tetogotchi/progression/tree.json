@@ -1,0 +1,1227 @@
+{
+  "nodes": [
+    {
+      "id": "combat_stance",
+      "branch": "combat",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 1
+      },
+      "rewards": {
+        "xp": {
+          "combat": 160
+        },
+        "items": {
+          "minecraft:stone_sword": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_blade",
+      "branch": "combat",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "combat_stance"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "combat": 220
+        },
+        "items": {
+          "minecraft:iron_sword": 1,
+          "minecraft:iron_ingot": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_guardian",
+      "branch": "combat",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "combat_blade"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 12
+      },
+      "rewards": {
+        "xp": {
+          "combat": 280
+        },
+        "items": {
+          "minecraft:iron_ingot": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_vanguard",
+      "branch": "combat",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "combat_guardian"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 25
+      },
+      "rewards": {
+        "xp": {
+          "combat": 340
+        },
+        "items": {
+          "minecraft:diamond_sword": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_valkyrie",
+      "branch": "combat",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "combat_vanguard"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 45
+      },
+      "rewards": {
+        "xp": {
+          "combat": 400
+        },
+        "items": {
+          "minecraft:diamond": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_warlord",
+      "branch": "combat",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "combat_valkyrie"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 70
+      },
+      "rewards": {
+        "xp": {
+          "combat": 460
+        },
+        "items": {
+          "minecraft:diamond": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_guardian_angel",
+      "branch": "combat",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "combat_warlord"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 100
+      },
+      "rewards": {
+        "xp": {
+          "combat": 520
+        },
+        "items": {
+          "minecraft:netherite_sword": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "combat_legend",
+      "branch": "combat",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "combat_guardian_angel"
+      ],
+      "mission": {
+        "type": "defeat_hostiles",
+        "target": 150
+      },
+      "rewards": {
+        "xp": {
+          "combat": 600
+        },
+        "items": {
+          "minecraft:golden_apple": 3
+        },
+        "unlocks": [
+          "judgement_cut"
+        ]
+      }
+    },
+    {
+      "id": "mining_first_vein",
+      "branch": "mining",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "ores_mined",
+        "target": 3
+      },
+      "rewards": {
+        "xp": {
+          "mining": 160
+        },
+        "items": {
+          "minecraft:torch": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_teto_pickaxe",
+      "branch": "mining",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "mining_first_vein"
+      ],
+      "mission": {
+        "type": "teto_ores_mined",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "mining": 220
+        },
+        "items": {
+          "minecraft:iron_pickaxe": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_deep",
+      "branch": "mining",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "mining_teto_pickaxe"
+      ],
+      "mission": {
+        "type": "ores_mined",
+        "target": 25
+      },
+      "rewards": {
+        "xp": {
+          "mining": 280
+        },
+        "items": {
+          "minecraft:torch": 16
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_teto_vein",
+      "branch": "mining",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "mining_deep"
+      ],
+      "mission": {
+        "type": "teto_ores_mined",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "mining": 340
+        },
+        "items": {
+          "minecraft:iron_ingot": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_diamond",
+      "branch": "mining",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "mining_teto_vein"
+      ],
+      "mission": {
+        "type": "ores_mined",
+        "target": 60
+      },
+      "rewards": {
+        "xp": {
+          "mining": 400
+        },
+        "items": {
+          "minecraft:diamond": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_teto_diamond",
+      "branch": "mining",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "mining_diamond"
+      ],
+      "mission": {
+        "type": "teto_ores_mined",
+        "target": 50
+      },
+      "rewards": {
+        "xp": {
+          "mining": 460
+        },
+        "items": {
+          "minecraft:diamond_pickaxe": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_master",
+      "branch": "mining",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "mining_teto_diamond"
+      ],
+      "mission": {
+        "type": "ores_mined",
+        "target": 120
+      },
+      "rewards": {
+        "xp": {
+          "mining": 520
+        },
+        "items": {
+          "minecraft:diamond": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "mining_teto_master",
+      "branch": "mining",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "mining_master"
+      ],
+      "mission": {
+        "type": "teto_ores_mined",
+        "target": 100
+      },
+      "rewards": {
+        "xp": {
+          "mining": 600
+        },
+        "items": {
+          "minecraft:netherite_scrap": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_first_goods",
+      "branch": "husbandry",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "collect_husbandry",
+        "target": 4
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 160
+        },
+        "items": {},
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_hay",
+      "branch": "husbandry",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "husbandry_first_goods"
+      ],
+      "mission": {
+        "type": "gather_hay",
+        "target": 6
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 220
+        },
+        "items": {
+          "minecraft:wheat": 8
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_wool",
+      "branch": "husbandry",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "husbandry_hay"
+      ],
+      "mission": {
+        "type": "collect_husbandry",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 280
+        },
+        "items": {
+          "minecraft:lead": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_breed",
+      "branch": "husbandry",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "husbandry_wool"
+      ],
+      "mission": {
+        "type": "breed_animals",
+        "target": 2
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 340
+        },
+        "items": {
+          "minecraft:golden_carrot": 3
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_ranch",
+      "branch": "husbandry",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "husbandry_breed"
+      ],
+      "mission": {
+        "type": "collect_husbandry",
+        "target": 45
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 400
+        },
+        "items": {
+          "minecraft:wheat": 16
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_breeder",
+      "branch": "husbandry",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "husbandry_ranch"
+      ],
+      "mission": {
+        "type": "breed_animals",
+        "target": 8
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 460
+        },
+        "items": {
+          "minecraft:golden_carrot": 6
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_pen",
+      "branch": "husbandry",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "husbandry_breeder"
+      ],
+      "mission": {
+        "type": "build_pens",
+        "target": 1
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 520
+        },
+        "items": {
+          "minecraft:oak_fence_gate": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "husbandry_guardian",
+      "branch": "husbandry",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "husbandry_pen"
+      ],
+      "mission": {
+        "type": "collect_husbandry",
+        "target": 80
+      },
+      "rewards": {
+        "xp": {
+          "husbandry": 600
+        },
+        "items": {
+          "minecraft:golden_apple": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_sprout",
+      "branch": "gardening",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "harvest_crops",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 160
+        },
+        "items": {},
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_tiller",
+      "branch": "gardening",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "gardening_sprout"
+      ],
+      "mission": {
+        "type": "till_soil",
+        "target": 4
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 220
+        },
+        "items": {
+          "minecraft:wheat_seeds": 8
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_greenhouse",
+      "branch": "gardening",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "gardening_tiller"
+      ],
+      "mission": {
+        "type": "harvest_crops",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 280
+        },
+        "items": {
+          "minecraft:bone_meal": 8
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_sower",
+      "branch": "gardening",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "gardening_greenhouse"
+      ],
+      "mission": {
+        "type": "plant_seeds",
+        "target": 8
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 340
+        },
+        "items": {
+          "minecraft:carrot": 8
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_harvest",
+      "branch": "gardening",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "gardening_sower"
+      ],
+      "mission": {
+        "type": "harvest_crops",
+        "target": 45
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 400
+        },
+        "items": {
+          "minecraft:pumpkin_seeds": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_fields",
+      "branch": "gardening",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "gardening_harvest"
+      ],
+      "mission": {
+        "type": "till_soil",
+        "target": 16
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 460
+        },
+        "items": {
+          "minecraft:bone_meal": 16
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_bloom",
+      "branch": "gardening",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "gardening_fields"
+      ],
+      "mission": {
+        "type": "harvest_crops",
+        "target": 80
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 520
+        },
+        "items": {
+          "minecraft:golden_apple": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "gardening_bounty",
+      "branch": "gardening",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "gardening_bloom"
+      ],
+      "mission": {
+        "type": "plant_seeds",
+        "target": 24
+      },
+      "rewards": {
+        "xp": {
+          "gardening": 600
+        },
+        "items": {
+          "minecraft:pumpkin": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_hello",
+      "branch": "friendship",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "pet_companion",
+        "target": 3
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 160
+        },
+        "items": {},
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_bond",
+      "branch": "friendship",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "friendship_hello"
+      ],
+      "mission": {
+        "type": "feed_bread",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 220
+        },
+        "items": {},
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_trust",
+      "branch": "friendship",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "friendship_bond"
+      ],
+      "mission": {
+        "type": "pet_companion",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 280
+        },
+        "items": {
+          "minecraft:bread": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_rest",
+      "branch": "friendship",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "friendship_trust"
+      ],
+      "mission": {
+        "type": "sleep_together",
+        "target": 3
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 340
+        },
+        "items": {
+          "minecraft:white_wool": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_care",
+      "branch": "friendship",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "friendship_rest"
+      ],
+      "mission": {
+        "type": "feed_bread",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 400
+        },
+        "items": {
+          "minecraft:cookie": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_apology",
+      "branch": "friendship",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "friendship_care"
+      ],
+      "mission": {
+        "type": "apologies",
+        "target": 3
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 460
+        },
+        "items": {
+          "minecraft:cake": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_lullaby",
+      "branch": "friendship",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "friendship_apology"
+      ],
+      "mission": {
+        "type": "sleep_together",
+        "target": 10
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 520
+        },
+        "items": {
+          "minecraft:golden_apple": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "friendship_forever",
+      "branch": "friendship",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "friendship_lullaby"
+      ],
+      "mission": {
+        "type": "pet_companion",
+        "target": 60
+      },
+      "rewards": {
+        "xp": {
+          "friendship": 600
+        },
+        "items": {
+          "minecraft:golden_apple": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sonic_awakening",
+      "branch": "sonic",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "ore_upgrades",
+        "target": 2
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 160
+        },
+        "items": {},
+        "unlocks": [
+          "sonic_tier_1",
+          "double_jump"
+        ]
+      }
+    },
+    {
+      "id": "sonic_mach1",
+      "branch": "sonic",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "sonic_awakening"
+      ],
+      "mission": {
+        "type": "sonic_boosts",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 220
+        },
+        "items": {
+          "minecraft:wind_charge": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sonic_double_jump",
+      "branch": "sonic",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "sonic_mach1"
+      ],
+      "mission": {
+        "type": "double_jumps",
+        "target": 8
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 300
+        },
+        "items": {
+          "minecraft:wind_charge": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sonic_mach2",
+      "branch": "sonic",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "sonic_double_jump",
+        "combat_stance"
+      ],
+      "mission": {
+        "type": "sonic_distance",
+        "target": 500
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 340
+        },
+        "items": {
+          "minecraft:wind_charge": 6
+        },
+        "unlocks": [
+          "sonic_tier_2"
+        ]
+      }
+    },
+    {
+      "id": "sonic_hyper",
+      "branch": "sonic",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "sonic_mach2"
+      ],
+      "mission": {
+        "type": "mount_jumps",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 400
+        },
+        "items": {
+          "minecraft:wind_charge": 6
+        },
+        "unlocks": [
+          "hyper_jump"
+        ]
+      }
+    },
+    {
+      "id": "sonic_hyper_jumps",
+      "branch": "sonic",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "sonic_hyper"
+      ],
+      "mission": {
+        "type": "hyper_jumps",
+        "target": 8
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 460
+        },
+        "items": {
+          "minecraft:diamond": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "sonic_star",
+      "branch": "sonic",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "sonic_hyper_jumps"
+      ],
+      "mission": {
+        "type": "sonic_distance",
+        "target": 3000
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 520
+        },
+        "items": {
+          "minecraft:wind_charge": 8
+        },
+        "unlocks": [
+          "flight"
+        ]
+      }
+    },
+    {
+      "id": "sonic_sky_master",
+      "branch": "sonic",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "sonic_star"
+      ],
+      "mission": {
+        "type": "flight_distance",
+        "target": 500
+      },
+      "rewards": {
+        "xp": {
+          "sonic": 600
+        },
+        "items": {
+          "minecraft:diamond": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_first_bloom",
+      "branch": "romance",
+      "x": 0.0,
+      "y": 0.0,
+      "requires": [],
+      "mission": {
+        "type": "flowers_given",
+        "target": 3
+      },
+      "rewards": {
+        "xp": {
+          "romance": 120
+        },
+        "items": {
+          "minecraft:pink_tulip": 2
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_gifts",
+      "branch": "romance",
+      "x": 1.05,
+      "y": 0.0,
+      "requires": [
+        "romance_first_bloom"
+      ],
+      "mission": {
+        "type": "romance_gifts",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "romance": 180
+        },
+        "items": {
+          "minecraft:cookie": 4
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_dates",
+      "branch": "romance",
+      "x": 2.1,
+      "y": 0.0,
+      "requires": [
+        "romance_gifts"
+      ],
+      "mission": {
+        "type": "romance_moments",
+        "target": 25
+      },
+      "rewards": {
+        "xp": {
+          "romance": 240
+        },
+        "items": {
+          "minecraft:cake": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_kisses",
+      "branch": "romance",
+      "x": 3.15,
+      "y": 0.0,
+      "requires": [
+        "romance_dates"
+      ],
+      "mission": {
+        "type": "romance_kisses",
+        "target": 5
+      },
+      "rewards": {
+        "xp": {
+          "romance": 300
+        },
+        "items": {
+          "minecraft:golden_apple": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_devotion",
+      "branch": "romance",
+      "x": 0.0,
+      "y": 0.9,
+      "requires": [
+        "romance_kisses"
+      ],
+      "mission": {
+        "type": "romance_moments",
+        "target": 60
+      },
+      "rewards": {
+        "xp": {
+          "romance": 380
+        },
+        "items": {
+          "minecraft:golden_apple": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_gifts_deep",
+      "branch": "romance",
+      "x": 1.05,
+      "y": 0.9,
+      "requires": [
+        "romance_devotion"
+      ],
+      "mission": {
+        "type": "romance_gifts",
+        "target": 20
+      },
+      "rewards": {
+        "xp": {
+          "romance": 460
+        },
+        "items": {
+          "minecraft:cake": 1
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_home",
+      "branch": "romance",
+      "x": 2.1,
+      "y": 0.9,
+      "requires": [
+        "romance_gifts_deep"
+      ],
+      "mission": {
+        "type": "romance_home",
+        "target": 1
+      },
+      "rewards": {
+        "xp": {
+          "romance": 560
+        },
+        "items": {
+          "minecraft:torch": 16
+        },
+        "unlocks": []
+      }
+    },
+    {
+      "id": "romance_wedding",
+      "branch": "romance",
+      "x": 3.15,
+      "y": 0.9,
+      "requires": [
+        "romance_home"
+      ],
+      "mission": {
+        "type": "wedding_plans",
+        "target": 1
+      },
+      "rewards": {
+        "xp": {
+          "romance": 760
+        },
+        "items": {
+          "minecraft:cake": 1
+        },
+        "unlocks": [
+          "wedding"
+        ]
+      }
+    }
+  ]
+}

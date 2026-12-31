@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": ["minecraft:leather_boots", "minecraft:iron_ingot", "minecraft:iron_ingot"],
+  "result": {"id": "tetogotchi:ice_skates", "count": 1}
+}

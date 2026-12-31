@@ -1,0 +1,25 @@
+allprojects {
+    afterEvaluate {
+        def output = layout.buildDirectory.dir('iteration13/checks')
+        def compileProbe = tasks.register('compileProbe', JavaCompile) {
+            dependsOn classes
+            source fileTree('tools/verify') { include '*.java' }
+            classpath = sourceSets.main.runtimeClasspath
+            destinationDirectory = output
+            options.release = 21
+        }
+        tasks.register('checkTeto', JavaExec) {
+            dependsOn compileProbe
+            classpath = files(output) + sourceSets.main.runtimeClasspath
+            mainClass = 'FabricProbe'
+            args 'entity.LifeCheck', 'entity.DateCheck', 'entity.FluidCheck', 'entity.PriorityCheck', 'entity.RomanceCheck', 'entity.RouteCheck', 'entity.RideCheck', 'client.render.PoseCheck', 'client.EffectsCheck', 'entity.AudioCheck'
+            systemProperty 'fabric.development', 'true'
+            systemProperty 'fabric.remapClasspathFile', file('.gradle/loom-cache/remapClasspath.txt').absolutePath
+            args 'entity.AngerCheck'
+            args 'entity.FlirtCheck', 'entity.ProposalCheck', 'entity.OutfitCheck', 'entity.RhythmCheck', 'entity.MemoryCheck'
+        args 'entity.BreedingCheck', 'WinterCheck', 'entity.FireworkCheck', 'entity.WakeCheck', 'entity.NewYearCheck'
+        args 'entity.WinterGamesCheck', 'entity.HomeEveningCheck', 'entity.DepartureCheck'
+            doFirst { file('build/iteration13/game').mkdirs() }
+        }
+    }
+}

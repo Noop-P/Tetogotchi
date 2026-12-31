@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tetogotchi:item/teto_spawn_egg"
+  }
+}

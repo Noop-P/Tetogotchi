@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "package": "com.tetogotchi.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SleepSkipMixin", "DiaryClickMixin", "DiaryScreenHandlerMixin", "DiaryDropMixin", "HostileTargetMixin", "AnimalBreedingMixin", "CelebrationRocketMixin", "PlaySnowballMixin", "RinkCellMixin"],
+  "client": [
+    "client.EntityRenderManagerMixin",
+    "client.GameRendererMixin",
+    "client.DreamFogMixin",
+    "client.SleepEmbraceMixin",
+    "client.DanceCameraMixin",
+    "client.DancePlayerMixin",
+    "client.DanceModelMixin",
+    "client.DanceHandsMixin",
+    "client.FireworkWalkMixin",
+    "client.WinterWeatherMixin",
+    "client.WinterGroundMixin",
+    "client.MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

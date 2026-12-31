@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": ["minecraft:white_wool", "minecraft:water_bucket"],
+  "result": {"id": "tetogotchi:compress", "count": 2}
+}

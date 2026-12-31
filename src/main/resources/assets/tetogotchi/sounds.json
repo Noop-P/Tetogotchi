@@ -1,0 +1,403 @@
+{
+  "teto.unlock": {
+    "subtitle": "subtitles.tetogotchi.unlock",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/unlock_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/unlock_2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/unlock_3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.level": {
+    "subtitle": "subtitles.tetogotchi.level",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/level_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/level_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.claim": {
+    "subtitle": "subtitles.tetogotchi.claim",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/claim_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/claim_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.vow": {
+    "subtitle": "subtitles.tetogotchi.vow",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/vow_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.gift": {
+    "subtitle": "subtitles.tetogotchi.gift",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/gift_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/gift_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.kiss": {
+    "subtitle": "subtitles.tetogotchi.kiss",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/kiss_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/kiss_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.sigh": {
+    "subtitle": "subtitles.tetogotchi.sigh",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/sigh_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/sigh_2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/sigh_3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.chuckle": {
+    "subtitle": "subtitles.tetogotchi.chuckle",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/chuckle_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/chuckle_2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/chuckle_3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.breath": {
+    "subtitle": "subtitles.tetogotchi.breath",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/breath_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/breath_2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/breath_3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.notice": {
+    "subtitle": "subtitles.tetogotchi.notice",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/notice_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/notice_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.sob": {
+    "subtitle": "subtitles.tetogotchi.sob",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/sob_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/sob_2",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/sob_3",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.protest": {
+    "subtitle": "subtitles.tetogotchi.protest",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/protest_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/protest_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.shout": {
+    "subtitle": "subtitles.tetogotchi.shout",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/shout_1",
+        "attenuation_distance": 24
+      },
+      {
+        "name": "tetogotchi:teto/shout_2",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.breakdown": {
+    "subtitle": "subtitles.tetogotchi.breakdown",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/breakdown_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.relief": {
+    "subtitle": "subtitles.tetogotchi.relief",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/relief_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.ten": {
+    "subtitle": "subtitles.tetogotchi.ten",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/ten_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.nine": {
+    "subtitle": "subtitles.tetogotchi.nine",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/nine_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.eight": {
+    "subtitle": "subtitles.tetogotchi.eight",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/eight_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.seven": {
+    "subtitle": "subtitles.tetogotchi.seven",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/seven_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.six": {
+    "subtitle": "subtitles.tetogotchi.six",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/six_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.five": {
+    "subtitle": "subtitles.tetogotchi.five",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/five_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.four": {
+    "subtitle": "subtitles.tetogotchi.four",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/four_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.three": {
+    "subtitle": "subtitles.tetogotchi.three",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/three_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.two": {
+    "subtitle": "subtitles.tetogotchi.two",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/two_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.one": {
+    "subtitle": "subtitles.tetogotchi.one",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/one_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.new_year": {
+    "subtitle": "subtitles.tetogotchi.new_year",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/new_year_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.ten_en": {
+    "subtitle": "subtitles.tetogotchi.ten",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/ten_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.nine_en": {
+    "subtitle": "subtitles.tetogotchi.nine",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/nine_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.eight_en": {
+    "subtitle": "subtitles.tetogotchi.eight",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/eight_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.seven_en": {
+    "subtitle": "subtitles.tetogotchi.seven",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/seven_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.six_en": {
+    "subtitle": "subtitles.tetogotchi.six",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/six_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.five_en": {
+    "subtitle": "subtitles.tetogotchi.five",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/five_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.four_en": {
+    "subtitle": "subtitles.tetogotchi.four",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/four_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.three_en": {
+    "subtitle": "subtitles.tetogotchi.three",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/three_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.two_en": {
+    "subtitle": "subtitles.tetogotchi.two",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/two_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.one_en": {
+    "subtitle": "subtitles.tetogotchi.one",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/one_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  },
+  "teto.new_year_en": {
+    "subtitle": "subtitles.tetogotchi.new_year",
+    "sounds": [
+      {
+        "name": "tetogotchi:teto/new_year_en_1",
+        "attenuation_distance": 24
+      }
+    ]
+  }
+}
